@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+current_doc_headings.txt
+current_doc_sections.txt
+current_doc_sections_utf8.txt
+sample_report_extract.txt

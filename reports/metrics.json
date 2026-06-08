@@ -1,0 +1,142 @@
+{
+  "data_path": "C:\\Users\\Hp\\OneDrive\\Masaüstü\\turkce-spam-kategori\\data\\spam.csv",
+  "random_state": 42,
+  "test_size": 0.2,
+  "duplicate_removed_rows": 250,
+  "all_clean_rows": 14302,
+  "category_model_rows": 5863,
+  "target_categories": [
+    "bahis",
+    "kişisel",
+    "banka",
+    "eticaret",
+    "kamu",
+    "otp"
+  ],
+  "results": {
+    "spam_label": {
+      "task": "spam_label",
+      "target_column": "label",
+      "rows": 14302,
+      "train_rows": 11441,
+      "test_rows": 2861,
+      "classes": [
+        "ham",
+        "spam"
+      ],
+      "model_path": "C:\\Users\\Hp\\OneDrive\\Masaüstü\\turkce-spam-kategori\\models\\spam_label_model.joblib",
+      "metrics": {
+        "accuracy": 0.9391821041593849,
+        "weighted_precision": 0.9391821041593849,
+        "weighted_recall": 0.9391821041593849,
+        "weighted_f1": 0.9391821041593849,
+        "macro_precision": 0.9252542305696494,
+        "macro_recall": 0.9252542305696494,
+        "macro_f1": 0.9252542305696494,
+        "classification_report": {
+          "ham": {
+            "precision": 0.95751953125,
+            "recall": 0.95751953125,
+            "f1-score": 0.95751953125,
+            "support": 2048.0
+          },
+          "spam": {
+            "precision": 0.8929889298892989,
+            "recall": 0.8929889298892989,
+            "f1-score": 0.8929889298892989,
+            "support": 813.0
+          },
+          "accuracy": 0.9391821041593849,
+          "macro avg": {
+            "precision": 0.9252542305696494,
+            "recall": 0.9252542305696494,
+            "f1-score": 0.9252542305696494,
+            "support": 2861.0
+          },
+          "weighted avg": {
+            "precision": 0.9391821041593849,
+            "recall": 0.9391821041593849,
+            "f1-score": 0.9391821041593849,
+            "support": 2861.0
+          }
+        }
+      }
+    },
+    "category_6": {
+      "task": "category_6",
+      "target_column": "kategori",
+      "rows": 5863,
+      "train_rows": 4690,
+      "test_rows": 1173,
+      "classes": [
+        "bahis",
+        "kişisel",
+        "banka",
+        "eticaret",
+        "kamu",
+        "otp"
+      ],
+      "model_path": "C:\\Users\\Hp\\OneDrive\\Masaüstü\\turkce-spam-kategori\\models\\category_model.joblib",
+      "metrics": {
+        "accuracy": 0.9803921568627451,
+        "weighted_precision": 0.9806581660748439,
+        "weighted_recall": 0.9803921568627451,
+        "weighted_f1": 0.9804308486082483,
+        "macro_precision": 0.9809674952552453,
+        "macro_recall": 0.9806741381929157,
+        "macro_f1": 0.9807209494124116,
+        "classification_report": {
+          "bahis": {
+            "precision": 0.9948186528497409,
+            "recall": 0.9846153846153847,
+            "f1-score": 0.9896907216494846,
+            "support": 195.0
+          },
+          "banka": {
+            "precision": 0.9694323144104804,
+            "recall": 0.9694323144104804,
+            "f1-score": 0.9694323144104804,
+            "support": 229.0
+          },
+          "eticaret": {
+            "precision": 0.9850746268656716,
+            "recall": 0.9850746268656716,
+            "f1-score": 0.9850746268656716,
+            "support": 201.0
+          },
+          "kamu": {
+            "precision": 0.9533678756476683,
+            "recall": 0.9945945945945946,
+            "f1-score": 0.9735449735449735,
+            "support": 185.0
+          },
+          "kişisel": {
+            "precision": 0.994475138121547,
+            "recall": 0.9782608695652174,
+            "f1-score": 0.9863013698630136,
+            "support": 184.0
+          },
+          "otp": {
+            "precision": 0.9886363636363636,
+            "recall": 0.9720670391061452,
+            "f1-score": 0.9802816901408451,
+            "support": 179.0
+          },
+          "accuracy": 0.9803921568627451,
+          "macro avg": {
+            "precision": 0.9809674952552453,
+            "recall": 0.9806741381929157,
+            "f1-score": 0.9807209494124116,
+            "support": 1173.0
+          },
+          "weighted avg": {
+            "precision": 0.9806581660748439,
+            "recall": 0.9803921568627451,
+            "f1-score": 0.9804308486082483,
+            "support": 1173.0
+          }
+        }
+      }
+    }
+  }
+}
